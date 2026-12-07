@@ -1,22 +1,19 @@
-## Some Public Drive Link
+# Public Drive Links
 
-> Mega
+## Drive [Bucket]
+<a href="https://drive.google.com/drive/folders/1Yko-dCa_pYZiGnRQF7q9Onowc986r4c7" target="_blank" rel="noopener noreferrer">https://drive.google.com/drive/folders/1Yko-dCa_pYZiGnRQF7q9Onowc986r4c7</a>
 
-https://mega.nz/folder/VQpnEZbJ#xtzB9q8GZSHQKDo0ZCa1aQ
+## Mega
+<a href="https://mega.nz/folder/VQpnEZbJ#xtzB9q8GZSHQKDo0ZCa1aQ" target="_blank" rel="noopener noreferrer">https://mega.nz/folder/VQpnEZbJ#xtzB9q8GZSHQKDo0ZCa1aQ</a>
 
-> Drive [Certificate]
+## Drive [Certificate]
+<a href="https://drive.google.com/drive/folders/1kVpJ7e6PS3RqCwfQ0OZire4WEDdYAjAu" target="_blank" rel="noopener noreferrer">https://drive.google.com/drive/folders/1kVpJ7e6PS3RqCwfQ0OZire4WEDdYAjAu</a>
 
-https://drive.google.com/drive/folders/1kVpJ7e6PS3RqCwfQ0OZire4WEDdYAjAu
+## Drive [NID]
+<a href="https://drive.google.com/drive/folders/1wEQO7Ys16Z2APUp-IKDuoVDLY2aw9imb" target="_blank" rel="noopener noreferrer">https://drive.google.com/drive/folders/1wEQO7Ys16Z2APUp-IKDuoVDLY2aw9imb</a>
 
-> Drive [NID]
+## Android File Host
+<a href="https://androidfilehost.com/?w=files&flid=329730" target="_blank" rel="noopener noreferrer">https://androidfilehost.com/?w=files&flid=329730</a>
 
-https://drive.google.com/drive/folders/1wEQO7Ys16Z2APUp-IKDuoVDLY2aw9imb
-
-> Android File Host
-
-https://androidfilehost.com/?w=files&flid=329730
-
-> Mega Upload
-
-https://mega.nz/megadrop/q-16RiPBwzk
-
+## Mega Upload
+<a href="https://mega.nz/megadrop/q-16RiPBwzk" target="_blank" rel="noopener noreferrer">https://mega.nz/megadrop/q-16RiPBwzk</a>
